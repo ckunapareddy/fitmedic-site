@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FIT MEDIC ankle support draft</title>
+<meta name="claude:search" content="Private design draft of the FIT MEDIC ankle support website, an online storefront with five views: Home, Products, Sizing, Guides and Support. Visitors switch between Germany and the United States and between English and German, compare two ankle supports, enter an ankle measurement to find a size, step through storyboards for how-to videos and open FAQs. White and FITMEDIC blue, a park walking photo and real product photos.">
+<meta name="description" content="FIT MEDIC ankle supports: compare styles, find your size and see how to put the support on.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{--ink:#10212f;--soft:#4b5d6b;--blue:#005fbe;--deep:#00448a;--sky:#e6f1fb;--line:#c9d6e1;--coal:#1a1a1a;--bg:#fff}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:light;font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance;overflow-wrap:break-word}
+h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}h1:focus{outline:0}
+p{margin:0;max-width:58ch}a{overflow-wrap:anywhere;color:var(--blue);text-underline-offset:3px}img,svg{display:block;max-width:100%;height:auto}button,input{font:inherit;color:inherit}button{cursor:pointer}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}.in{max-width:1200px;margin:auto}.lead{max-width:54ch;font-size:19px;color:var(--soft);margin-top:14px}.small{font-size:15px;max-width:50ch;color:var(--soft);line-height:1.5}
+.sky{background:var(--sky)}.blue{background:var(--blue);color:#fff}.blue a{color:#fff}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:11px 24px;border:2px solid var(--blue);border-radius:6px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;text-align:center;line-height:1.25}
+.cta:hover{background:var(--deep);border-color:var(--deep)}.cta.alt{background:#fff;color:var(--blue)}.cta.alt:hover{background:var(--sky);border-color:var(--blue)}.cta.ph,.cta.ph:hover{background:#fff;color:var(--ink);border:2px dashed var(--soft)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:clip;background:#fff}.seg button{min-height:44px;min-width:44px;padding:6px 13px;border:0;background:none;font-weight:500;font-size:15px;color:var(--ink)}.seg{flex:none}.seg [aria-pressed=true]{background:var(--ink);color:#fff;font-weight:700}
+:focus-visible{outline:3px solid #ffb000;outline-offset:2px;box-shadow:0 0 0 2px var(--ink)}.seg :focus-visible{outline-offset:-4px;box-shadow:none}
+[hidden],body[data-market=de] [data-m=us],body[data-market=us] [data-m=de]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h1:focus,h1:focus-visible{outline:0;box-shadow:none}
+</style>
+</head>
+<body data-market="de">
+<style>
+.draft{background:#ffd45c;color:#10212f;padding:8px max(5vw,18px);text-align:center;font-weight:700;font-size:15px}
+header{background:#fff;border-bottom:1px solid var(--line);padding:10px max(5vw,18px);z-index:9}header .in{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
+header img{width:172px;height:auto}nav{display:flex;gap:2px 22px;margin-inline-start:auto}nav a{line-height:46px;color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;white-space:nowrap;border-bottom:3px solid transparent}nav a:hover{border-color:var(--line)}nav a[aria-current]{border-color:var(--blue);color:var(--blue);font-weight:700}
+#menu{display:none;min-height:44px;padding:6px 16px;background:#fff;border:1px solid var(--line);border-radius:6px;font-weight:700;margin-inline-start:auto}.sets{display:flex;flex-wrap:wrap;gap:8px}
+@media(min-width:1140px){header{position:sticky;top:0}}@media(max-width:1139px){#menu{display:block}nav{display:none;order:3;width:100%;flex-direction:column}nav.open{display:flex}.sets{order:2;width:100%;justify-content:space-between}}
+</style>
+<div class="draft" role="note" data-de="Privater Designentwurf. Nicht die Live-Website von FIT MEDIC.">Private design draft. Not the live FIT MEDIC website.</div>
+<header><div class="in">
+<a href="#home"><img src="img/logo-on-light.png" width="1016" height="184" alt="FITMEDIC" ></a>
+<button id="menu" aria-expanded="false" aria-controls="nav" data-de="Menü">Menu</button>
+<nav id="nav" aria-label="Main" data-aria-de="Hauptnavigation"><a href="#home" data-de="Start">Home</a><a href="#products" data-de="Produkte">Products</a><a href="#sizing" data-de="Größe">Sizing</a><a href="#guides" data-de="Anleitungen">Guides</a><a href="#support" data-de="Hilfe">Support</a></nav>
+<div class="sets"><div class="seg" role="group" aria-label="Country" data-aria-de="Land"><button data-market-set="de" aria-pressed="true" data-de="Deutschland">Germany</button><button data-market-set="us" aria-pressed="false" data-de="USA">United States</button></div>
+<div class="seg" role="group" aria-label="Language" data-aria-de="Sprache"><button data-lang-set="en" aria-pressed="true" lang="en" aria-label="English">EN</button><button data-lang-set="de" aria-pressed="false" lang="de" aria-label="Deutsch">DE</button></div></div>
+</div></header>
+<main>
+
+<!-- HOME -->
+<section data-view="home">
+<style>
+.hero{position:relative;overflow:clip;background:#f1f5f6;padding:0 max(5vw,18px)}
+/* the photo is always shown at full height, so head and feet stay in frame at every width */
+.hero::before{content:"";position:absolute;top:0;right:0;height:100%;aspect-ratio:2;background:url(img/hero.jpg) center/100% 100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.88),rgba(255,255,255,.84) 46%,rgba(255,255,255,.62) 52%,transparent 64%)}
+.hero .in{position:relative;z-index:1;min-height:clamp(540px,44vw,720px);display:flex;align-items:center}.hero .tx{width:min(560px,48%);padding:48px 0}.hero p{font-size:20px;margin-top:20px;color:#1d3344}.hero .where{font-size:15px;margin-top:20px}.hero .ai{position:absolute;right:0;bottom:12px;margin:0;background:#fff;color:var(--ink);font-size:14px;line-height:1.4;padding:4px 10px;border-radius:4px}
+@media(max-width:860px){.hero{--h:clamp(270px,60vw,500px);background:var(--sky);padding-top:var(--h)}.hero::before{inset:0 0 auto;height:var(--h);aspect-ratio:auto;background:url(img/hero.jpg) 76% 0/auto 100%;-webkit-mask:none;mask:none}.hero::after{display:none}.hero .in{min-height:0;flex-direction:column;align-items:flex-start;padding-bottom:28px}.hero .tx{width:auto;padding:32px 0 12px}.hero .ai{position:static;margin-top:16px}}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.feat .ph1{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px}.feat .ph1 img{margin:auto;max-height:480px;width:auto}
+.facts{list-style:none;padding:0;margin:24px 0 0;border-top:1px solid var(--line)}.facts li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}.facts b{font-weight:700}
+.rank{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:center;background:var(--sky);border-radius:8px;padding:16px 20px;margin-top:24px}.rank strong{font:800 44px/1 "Red Hat Display",sans-serif;color:var(--blue);white-space:nowrap}.rank b{display:block;line-height:1.3}.rank .small{grid-column:1/-1;margin-top:4px}@media(max-width:460px){.rank{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.feat .ph1 img{max-height:340px}}
+</style>
+<div class="hero"><div class="in"><div class="tx"><h1 tabindex="-1" data-de="Ihr Tag. Ihr Tempo. Ihre Bandage.">Your day. Your pace. Your support.</h1>
+<p data-de="Sprung&shy;gelenk&shy;bandagen für Spaziergänge, Arbeit und alltägliche Bewegung. Mit Riemen, die Sie selbst einstellen, und einer Größe, die Sie nachmessen können.">Ankle supports for walking, work and everyday movement, with straps you adjust yourself and a size you can measure for.</p>
+<div class="acts"><a class="cta" href="#products" data-de="Bandagen ansehen">See the ankle supports</a><a class="cta alt" href="#sizing" data-de="Größe finden">Find your size</a></div>
+<p class="where" data-m="de" data-de="Deutschland: Sie kaufen auf Amazon.de.">Germany: you buy on Amazon.de.</p><p class="where" data-m="us" data-de="USA: Verfügbarkeit noch nicht bestätigt, Händler folgt (Platzhalter).">United States: availability not confirmed, retailer to follow (placeholder).</p></div><p class="ai" data-de="KI-generiertes Modellbild">AI-generated model image</p></div></div>
+
+<div class="band"><div class="in feat">
+<div class="ph1"><img src="img/foot.png" width="545" height="714" alt="Grey and blue FIT MEDIC ankle support with crossed straps, worn on a bare foot" data-alt-de="Grau-blaue FIT MEDIC Sprunggelenkbandage mit gekreuzten Riemen am Fuß"></div>
+<div><h2 data-de="Halt, den Sie selbst einstellen">A hold you set yourself</h2>
+<p class="lead" data-de="Eine Sprunggelenkbandage soll sitzen, ohne zu drücken. Hier ziehen Sie die Riemen so fest, wie es für Sie angenehm ist.">An ankle support should stay put without pinching. Here you pull the straps as firm as feels comfortable.</p>
+<ul class="facts"><li><b data-de="Riemen">Straps</b><span data-de="Unter dem Fuß hindurch, zum X gekreuzt, oberhalb der Ferse befestigt">Under the foot, crossed in an X, fastened above the heel</span></li><li><b data-de="Größen">Sizes</b><span data-de="S bis XL, für 17 bis 31 cm Knöchelumfang">S to XL, for ankles 17 to 31 cm (6.7 to 12.2 in) around</span></li><li><b data-de="Im Schuh">In your shoe</b><span data-de="Unter einer dünnen Socke">Under a thin sock</span></li></ul>
+<div data-rank></div>
+<div class="acts"><a class="cta" href="#products" data-de="Produkte vergleichen">Compare the products</a></div></div>
+</div></div>
+
+<style>
+.faces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:34px}.faces a{color:var(--ink);text-decoration:none}.faces img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}.faces .dg{display:flex;align-items:end;aspect-ratio:1;background:var(--sky);border-radius:8px;padding:12px 12px 0;overflow:hidden}.faces b{display:block;margin-top:12px;font:700 20px/1.25 "Red Hat Display",sans-serif}.faces a:hover b{text-decoration:underline}.faces span{color:var(--soft);font-size:16px}
+@media(max-width:820px){.faces{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.strip{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:center}.four{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.four div{background:#fff;color:var(--ink);text-align:center;padding:18px 4px;font-size:15px}.four b{display:block;font:800 30px/1.1 "Red Hat Display",sans-serif;color:var(--blue)}
+@media(max-width:820px){.strip{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band blue"><div class="in strip"><div><h2 data-de="Ein Maßband, eine Zahl, Ihre Größe">One tape measure, one number, your size</h2><p style="margin-top:14px" data-de="Barfuß am Knöchel messen. Genau auf der Grenze gilt die größere Größe.">Measure barefoot at the ankle bone. Right on a boundary, take the larger size.</p><div class="acts"><a class="cta alt" href="#sizing" data-de="Zum Größenfinder">Open the size finder</a></div></div><div class="four" data-four></div></div></div>
+<div class="band"><div class="in"><h2 data-de="Kurz erklärt, von Anfang bis Pflege">Short guides, from first fit to care</h2><p class="lead" data-de="Geschriebene Schritte, denen Sie jetzt folgen können. Die neuen Videos sind noch in Planung.">Written steps you can follow now. The new videos are still being planned.</p><div class="faces" data-faces></div><p class="small" style="margin-top:20px" data-de="Die Personen sind KI-generierte Modelle, keine Kundinnen, Kunden oder Fachleute.">The people shown are AI-generated models, not customers or health professionals.</p><p style="margin-top:18px"><a href="#guides" data-topic="kmeasure" data-de="Sie haben eine Kniebandage? Zu den Knieanleitungen">Have a knee support? Go to the knee guides</a></p></div></div>
+</section>
+
+<!-- PRODUCTS -->
+<section data-view="products" hidden>
+<style>
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:44px}.main{background:#fff;border:1px solid var(--line);border-radius:10px;height:clamp(320px,46vw,540px);display:flex;align-items:center;justify-content:center;padding:20px}.main img{max-height:100%;width:auto;object-fit:contain}.main img.round{border-radius:50%}
+.th{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}.th button{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px;aspect-ratio:1}.th button[aria-pressed=true]{border:3px solid var(--blue);padding:4px}.th img{width:100%;height:100%;object-fit:contain}.cap{margin-top:10px}
+.buy{border:1px solid var(--line);border-radius:10px;padding:22px;margin-top:24px}.buy .acts{margin-top:16px}.buy .rank{margin:0 0 18px}
+.gel{margin:0}.gel>div{position:relative;background:#fff;border:1px solid var(--line);border-radius:10px;padding:52px 20px 20px}.gel img{margin:auto}.gel figcaption{margin-top:10px}.pv{position:absolute;top:12px;left:12px;background:#ffd45c;color:#10212f;font-weight:700;font-size:14px;line-height:1.4;padding:4px 10px;border-radius:4px}
+table{width:100%;border-collapse:collapse;margin-top:22px}th,td{text-align:start;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}thead th{font-family:"Red Hat Display",sans-serif;font-size:18px}
+@media(max-width:820px){.prod{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.stack thead{display:none}.stack tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}.stack th,.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l) ": ";font-weight:700}}
+</style>
+<div class="band" style="padding-bottom:clamp(40px,5vw,64px)"><div class="in"><h1 tabindex="-1" data-de="Sprung&shy;gelenk&shy;bandagen">Ankle supports</h1><p class="lead" data-de="Zwei Ausführungen. Der wichtigste Unterschied für Ihre Bestellung ist die Größe.">Two versions. The difference that matters most when you order is the size.</p>
+<article class="prod"><div><div class="main"><img id="shot" alt=""></div><div class="th" id="thumbs"></div><p class="small cap" id="shotcap"></p></div>
+<div><h2 data-de="Mit verstellbaren Kreuzbändern">With adjustable cross straps</h2><p class="lead" data-de="Für alle, die den Halt im Alltag selbst nachstellen möchten.">For anyone who wants to adjust the hold through the day.</p>
+<ul class="facts"><li><b data-de="Aufbau">Build</b><span data-de="Elastische Bandage mit Riemen und Klettverschluss">Stretch sleeve with straps and a hook-and-loop fastener</span></li><li><b data-de="Anlegen">Putting on</b><span><span data-de="Vier Schritte.">Four steps.</span> <a href="#guides" data-topic="wear" data-de="Anleitung ansehen">See the guide</a></span></li><li><b data-de="Größen">Sizes</b><span><span data-de="S, M, L, XL. An der Grenze die größere.">S, M, L, XL. On a boundary, the larger.</span> <a href="#sizing" data-pick="std" data-de="Größe finden">Find your size</a></span></li><li><b data-de="Pflege">Care</b><span data-de="Handwäsche, lauwarm, an der Luft trocknen">Hand wash lukewarm, air dry</span></li></ul>
+<div class="buy"><div data-rank></div>
+<div data-m="de"><h3 data-de="Kauf auf Amazon.de">You buy on Amazon.de</h3><p data-de="Sie verlassen diese Website. Preis, Bestand, Lieferung und Rückgabe sehen Sie bei Amazon.">You leave this site. Price, stock, delivery and returns are shown on Amazon.</p><div class="acts"><a class="cta" href="https://www.amazon.de/-/en/FIT-MEDIC-Professional-Adjustable-Protection/dp/B0CRF85ZFM?th=1" target="_blank" rel="noopener" data-de="Auf Amazon.de ansehen">See it on Amazon.de</a></div></div>
+<div data-m="us"><h3 data-de="Händler in den USA: Platzhalter">US retailer: placeholder</h3><p data-de="Verfügbarkeit, Händler und Starttermin in den USA sind noch nicht bestätigt.">US availability, retailer and launch date are not confirmed yet.</p><div class="acts"><button class="cta ph" data-ph data-de="US-Händler (Platzhalter)">US retailer (placeholder)</button></div></div></div></div></article></div></div>
+<div class="band sky"><div class="in prod" style="margin-top:0"><figure class="gel"><div><img src="img/gel.jpg" width="361" height="522" alt="Gray and blue FIT MEDIC ankle support with gel pads and crossed straps, pulled up by two hands" data-alt-de="Grau-blaue FIT MEDIC Sprunggelenkbandage mit Gelpolstern und gekreuzten Riemen, von zwei Händen hochgezogen"><span class="pv" data-de="Vorschaubild, vor dem Start ersetzen">Preview image, replace before launch</span></div><figcaption class="small" data-de="Bild: FIT MEDIC Angebot auf Amazon.de, ASIN B0G4F7KHJF. Ausschnitt; das blaue Leuchten ist ein Grafikeffekt.">Image: FIT MEDIC listing on Amazon.de, ASIN B0G4F7KHJF. Cropped; the blue glow is a graphic effect.</figcaption></figure>
+<div><h2 data-de="Mit Gelpolstern">With gel pads</h2><p class="lead" data-de="Zwei Gelpolster brauchen innen 1 bis 2 cm Platz.">Two gel pads take up 1 to 2 cm of room inside.</p><ul class="facts"><li><b data-de="Größe">Size</b><span><span data-de="Immer eine Größe größer bestellen. Über XL gibt es keine Größe.">Always order one size larger. There is no size above XL.</span> <a href="#sizing" data-pick="gel" data-de="Größe finden">Find your size</a></span></li><li><b data-de="Form">Shape</b><span data-de="Grau-blau, vorne offen, mit gekreuzten Riemen">Gray and blue, open toe, with crossed straps</span></li><li><b data-de="Details">Details</b><span data-de="Material und Größen bitte im Angebot prüfen">Check material and sizes on the listing</span></li></ul>
+<div class="acts"><a class="cta alt" data-m="de" href="https://www.amazon.de/dp/B0FNLD6CPV" target="_blank" rel="noopener" data-de="Gelpolster-Bandage auf Amazon.de">See the gel-pad version on Amazon.de</a><button class="cta ph" data-m="us" data-ph data-de="US-Händler (Platzhalter)">US retailer (placeholder)</button></div></div></div></div>
+<div class="band"><div class="in"><h2 data-de="Direkt verglichen">Compared side by side</h2><table class="stack"><thead><tr><th scope="col"><span data-de="Frage">Question</span></th><th scope="col" data-de="Kreuzbänder">Cross straps</th><th scope="col" data-de="Gelpolster">Gel pads</th></tr></thead><tbody>
+<tr><th scope="row" data-de="Was fällt auf?">What stands out?</th><td data-de="Halt selbst einstellbar">You adjust the hold</td><td data-de="Zwei Polster innen, ebenfalls mit Riemen">Two pads inside, also with straps</td></tr>
+<tr><th scope="row" data-de="Welche Größe?">Which size?</th><td data-de="Laut Tabelle">As measured</td><td data-de="Eine größer">One size larger</td></tr>
+<tr><th scope="row" data-de="Umfang 27 bis 31 cm?">Ankle 27 to 31 cm?</th><td>XL</td><td data-de="Keine passende Größe">No size to offer</td></tr></tbody></table>
+<p style="margin-top:28px" data-de="Bei Schmerzen oder einer Verletzung fragen Sie bitte zuerst medizinisches Fachpersonal. Diese Website kann nicht sagen, welche Versorgung Sie brauchen.">If you have pain or an injury, ask a healthcare professional first. This site can’t tell you what care you need.</p></div></div>
+</section>
+
+<!-- SIZING -->
+<section data-view="sizing" hidden>
+<style>
+.tool{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);margin-top:40px}.meas{background:var(--sky);border-radius:10px;padding:24px 24px 0;display:flex;flex-direction:column}.meas ol{margin:0;padding-inline-start:22px}.meas li{margin-bottom:8px}.meas svg{width:100%;max-height:330px;margin-top:auto}
+fieldset{border:0;padding:0;margin:0 0 24px}legend,.lab{font-weight:700;padding:0;margin-bottom:8px;display:block}.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opts label{display:flex;gap:10px;align-items:center;min-height:54px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;cursor:pointer}.opts label:has(:checked){border:2px solid var(--blue);padding:7px 13px;font-weight:700}.opts input{accent-color:var(--blue);width:20px;height:20px;flex:none}
+.row{display:flex;gap:10px;flex-wrap:wrap}#num{width:120px;min-height:48px;font-size:21px;font-weight:700;padding:6px 12px;background:#fff;border:1px solid var(--soft);border-radius:6px}input[type=range]{width:100%;height:44px;accent-color:var(--blue);margin:8px 0 0}
+.scale{position:relative;display:grid;grid-template-columns:3fr 4fr 3fr 4fr;gap:3px;margin-top:22px}.scale div{background:var(--sky);padding:10px 2px;text-align:center;font-size:14px;line-height:1.35}.scale b{display:block;font-size:20px}.scale .on{background:var(--blue);color:#fff}.scale #mark{position:absolute;top:-13px;padding:0;margin-left:-9px;background:none;border:9px solid transparent;border-top:12px solid var(--ink);border-bottom:0}
+.res{margin-top:26px;border-top:3px solid var(--ink);padding-top:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}#big{font:800 80px/1 "Red Hat Display",sans-serif;min-width:80px;color:var(--blue)}#r2{color:var(--soft);font-size:16px;margin-top:4px}
+@media(max-width:820px){.tool{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.opts{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.rules p{margin-top:8px}@media(max-width:760px){.rules{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="in"><h1 tabindex="-1" data-de="Finden Sie Ihre Größe">Find your size</h1><p class="lead" data-de="Für Sprunggelenkbandagen zählt der Umfang am Knöchel, nicht die Schuhgröße.">For ankle supports, what counts is the distance around your ankle, not your shoe size.</p><p style="margin-top:10px"><a href="#guides" data-topic="kmeasure" data-de="Knie messen? Zur Knieanleitung">Measuring a knee? See the knee guide</a></p>
+<div class="tool"><div class="meas"><ol><li data-de="Barfuß, der Fuß steht flach auf dem Boden.">Go barefoot, with your foot flat on the floor.</li><li data-de="Ein weiches Maßband gerade um den Knöchel legen, auf Höhe des Knöchelknochens. Nicht schräg um die Ferse.">Wrap a soft tape straight around, level with the ankle bone. Don’t run it diagonally around the heel.</li><li data-de="Das Band liegt an, ohne einzuschneiden. Messen Sie die Seite, an der Sie die Bandage tragen.">Keep it snug, not tight. Measure the ankle you’ll wear it on.</li></ol>
+<svg id="tapefig" viewBox="0 110 500 400" role="img" aria-label="Diagram: tape measure level around the ankle bone" data-aria-de="Zeichnung: Maßband waagerecht um den Knöchel"><path d="M236-10C240 90 252 170 246 250C243 300 215 335 170 368C130 396 90 412 62 432C38 450 40 482 70 488C150 496 230 484 290 488C330 491 372 498 400 486C430 470 424 430 408 400C394 370 388 330 392 280C396 200 428 110 430-10" fill="#fff" stroke="#10212f" stroke-width="5"/><path d="M219 318Q305 358 390 318" fill="none" stroke="#005fbe" stroke-width="20"/><circle cx="322" cy="338" r="9" fill="#fff" stroke="#10212f" stroke-width="4"/><path d="M206 312H150" stroke="#005fbe" stroke-width="4"/><rect x="18" y="284" width="134" height="56" rx="6" fill="#005fbe"/><text id="tape" x="85" y="321" text-anchor="middle" fill="#fff" font-size="25" font-weight="700">22 cm</text></svg></div>
+<form id="form"><fieldset><legend data-de="Ausführung">Version</legend><div class="opts"><label><input type="radio" name="v" id="v-std" value="std" checked><span data-de="Kreuzbänder">Cross straps</span></label><label><input type="radio" name="v" id="v-gel" value="gel"><span data-de="Gelpolster">Gel pads</span></label></div></fieldset>
+<label class="lab" for="num" data-de="Knöchelumfang">Ankle measurement</label><div class="row"><input id="num" inputmode="decimal" autocomplete="off" value="22"><div class="seg" role="group" aria-label="Unit" data-aria-de="Einheit"><button type="button" data-unit="cm" aria-pressed="true">cm</button><button type="button" data-unit="in" aria-pressed="false" data-de="Zoll">in</button></div></div>
+<input type="range" id="rng" min="15" max="33" step="0.5" value="22" aria-label="Ankle measurement slider" data-aria-de="Regler für Knöchelumfang"><div class="scale" id="scale"></div>
+<div class="res" aria-live="polite"><div id="big">M</div><div><p id="r1"></p><p id="r2"></p></div></div>
+<div class="acts"><a class="cta alt" href="#products" data-de="Zu den Produkten">Go to the products</a></div></form></div></div></div>
+<div class="band sky"><div class="in rules"><div><h2 style="font-size:26px" data-de="Genau auf der Grenze">Right on a boundary</h2><p data-de="Nehmen Sie die größere Größe. Bei 24 cm ist das L.">Take the larger size. At 24 cm, that is L.</p></div><div><h2 style="font-size:26px" data-de="Mit Gelpolstern">With gel pads</h2><p data-de="Eine Größe größer bestellen. Wer ohne Polster XL braucht, findet hier keine passende Größe.">Order one size larger. If you already measure XL, there is no size to go up to.</p></div><div><h2 style="font-size:26px" data-de="Unsicher?">Not sure?</h2><p data-de="Schreiben Sie an <a href='mailto:support@fitmedic.com'>support@fitmedic.com</a> mit Messwert und Produktlink.">Write to <a href="mailto:support@fitmedic.com">support@fitmedic.com</a> with your measurement and the product link.</p></div></div></div>
+</section>
+
+<!-- GUIDES -->
+<section data-view="guides" hidden>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:20px 40px;margin-top:36px}.tabs h2{font-size:19px;margin-bottom:10px}.tabs div div{display:flex;flex-wrap:wrap;gap:10px}.tabs button{min-height:48px;padding:8px 16px;background:#fff;border:1px solid var(--line);border-radius:8px;font-weight:700;line-height:1.25}.tabs [aria-pressed=true]{border:2px solid var(--blue);padding:7px 15px;background:var(--sky);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.board{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px;margin-top:20px}.scr{position:relative;background:var(--sky);border-radius:10px;aspect-ratio:16/10;display:grid}.scr>*{grid-area:1/1;border-radius:10px}.scr>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.scr .still{display:flex;align-items:center;justify-content:center;background:#fff;padding:48px 20px 92px;position:absolute;inset:0;border:1px solid var(--line)}.scr .still img,.scr .still svg{height:100%;width:auto;border-radius:50%}.scr .still svg{border-radius:0}.scr .card{display:grid;place-content:center;background:var(--blue);color:#fff;padding:60px 8% 100px;font:800 clamp(22px,3.4vw,40px)/1.15 "Red Hat Display",sans-serif;text-align:center}
+.scr>.badge{align-self:start;justify-self:start;margin:12px;position:relative;z-index:1;border-radius:4px;background:#ffd45c;color:#10212f;font-weight:700;font-size:14px;padding:4px 10px;border-radius:4px}.scr>.sub{align-self:end;position:relative;border-radius:0 0 10px 10px;background:#10212f;color:#fff;padding:14px 18px;min-height:78px;display:flex;align-items:center;line-height:1.4}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:12px;flex-wrap:wrap}.ctl button{min-height:46px;padding:8px 18px;border:1px solid var(--soft);background:#fff;border-radius:6px;font-weight:700}.ctl button:disabled{opacity:.45;cursor:default}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.list button{width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 10px;line-height:1.4;font-size:16px}.list [aria-pressed=true]{background:var(--sky);font-weight:700}
+@media(max-width:900px){.board{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.scr{aspect-ratio:4/5}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:34px 0 0;padding:0;list-style:none}.steps img{width:100%;border-radius:50%;border:1px solid var(--line);background:#fff}.steps h3{margin:16px 0 6px}@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:44px}.two>div{background:#fff;border-radius:10px;padding:26px}.two .rem{background:var(--coal);color:#fff}.two p{margin-top:8px}.num{margin:12px 0 0;padding-inline-start:22px}.num li{margin-bottom:8px;max-width:58ch}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band"><div class="in"><h1 tabindex="-1" data-de="Anleitungen">Guides</h1><p class="lead" data-de="Maßgeblich sind die geschriebenen Schritte unten. Die Szenen sind Storyboards für neue Videos, keine fertigen Videos.">Follow the written steps below. The scenes are storyboards for new videos, not finished footage.</p>
+<div class="tabs" id="tabs"></div><div class="board"><div><div class="scr" id="scr" aria-live="polite"></div><div class="ctl"><button id="prev" data-de="Zurück">Back</button><button id="next" data-de="Weiter">Next</button><span id="pos"></span></div><p class="small" id="src" style="margin-top:10px"></p></div><ol class="list" id="list"></ol></div></div></div>
+<div class="band sky" data-g="ankle"><div class="in"><h2 data-de="Kreuzbänder anlegen: vier Schritte">Putting on the cross straps: four steps</h2><ol class="steps" id="steps"></ol><p class="small" style="margin-top:18px" data-de="Referenzfotos der schwarzen Ausführung aus der bestehenden FIT MEDIC Anleitung.">Reference photos of the black version, from the existing FIT MEDIC guide.</p>
+<div class="two"><div><h3 data-de="Sitzt sie richtig?">Does it fit?</h3><p data-de="Die Bandage liegt fest an, ist aber nie eng. Zwei Finger passen unter den Riemen.">The support is snug but never tight. Two fingers slide under the strap.</p></div>
+<div class="rem"><h3 data-de="Bandage abnehmen">Remove the support</h3><p data-de="bei Taubheit, Kribbeln, Unbehagen oder Verfärbung der Haut. Halten die Beschwerden an, holen Sie ärztlichen Rat ein.">if you notice numbness, tingling, discomfort or a change in skin color. If problems continue, see a doctor.</p></div></div>
+<p class="small" style="margin-top:24px" data-de="Vor der Anwendung: Fragen Sie medizinisches Fachpersonal, ob und wie lange Sie die Bandage tragen sollten. Nur auf sauberer, unverletzter Haut tragen und nicht bei Allergie gegen ein Material. Bei Hautreizung, anhaltenden oder stärkeren Beschwerden nicht weiter tragen und ärztlich abklären lassen.">Before use: ask a healthcare professional whether and how long to wear the support. Wear it only on clean, intact skin, and not if you’re allergic to any of the materials. If skin gets irritated, or pain lasts or worsens, stop and get medical advice.</p></div></div>
+<div class="band sky" data-g="knee" hidden><div class="in"><h2 data-de="Kniebandage mit Gel-Kniescheibenpolster">Knee support with gel kneecap cushion</h2><p class="lead" data-de="Nur Anleitung. Wo Sie die Kniebandage kaufen können, ist hier noch nicht bestätigt.">Guide only. Where to buy the knee support isn’t confirmed here yet.</p>
+<div class="two"><div><h3 data-de="So messen Sie">How to measure</h3><ol class="num"><li data-de="Stehen Sie mit geradem, entspanntem Bein.">Stand with your leg straight and relaxed.</li><li data-de="Legen Sie ein weiches Maßband über die Mitte der Kniescheibe um das Knie. Waagerecht, anliegend, nicht eng.">Wrap a soft tape around your knee, over the center of the kneecap. Level and snug, not tight.</li><li data-de="Messen Sie das Bein, an dem Sie die Bandage tragen.">Measure the leg you’ll wear the support on.</li></ol>
+<table><thead><tr><th scope="col" data-de="Größe">Size</th><th scope="col" data-de="Umfang an der Kniescheibe">Around the kneecap</th></tr></thead><tbody id="ksize"></tbody></table><p style="margin-top:14px" data-de="Zwischen zwei Größen oder bei kräftigen Oberschenkeln: die größere Größe wählen.">Between sizes, or muscular thighs? Take the larger size.</p></div>
+<div><h3 data-de="So legen Sie sie an">How to put it on</h3><ol class="num"><li data-de="Prüfen Sie, ob Sie die richtige Größe haben.">Check that you have the right size.</li><li data-de="Setzen Sie sich. Das FITMEDIC Logo zeigt nach außen, die weitere Öffnung zum Oberschenkel.">Sit down. The FITMEDIC logo faces out, the wider opening points toward your thigh.</li><li data-de="Fuß hindurchführen und die Bandage gleichmäßig an beiden Seiten hochziehen, nicht nur am oberen Rand.">Slide your foot through and pull the sleeve up by both sides evenly, not by the top edge.</li><li data-de="Den Gelring mittig auf die Kniescheibe setzen. Die seitlichen Stützen liegen links und rechts am Knie.">Center the gel ring over your kneecap. The side supports sit on either side of the knee.</li><li data-de="Falten glatt streichen.">Smooth out any wrinkles.</li><li data-de="Zum Ausziehen von oben abrollen.">To take it off, roll it down from the top.</li></ol></div>
+<div class="rem"><h3 data-de="Bandage abnehmen">Remove the support</h3><p data-de="bei Taubheit, Kribbeln, Unbehagen oder Verfärbung der Haut. Sie soll fest anliegen, aber nie eng sein.">if you notice numbness, tingling, discomfort or a change in skin color. It should be snug, but never tight.</p></div>
+<div><h3 data-de="Vor der Anwendung">Before you use it</h3><p data-de="Enthält Silikon: nicht bei Silikon- oder anderer Materialallergie tragen. Nur auf sauberer, unverletzter Haut. Fragen Sie medizinisches Fachpersonal, ob und wie lange Sie sie tragen sollten, und hören Sie bei Hautreizung oder anhaltenden oder stärkeren Beschwerden auf.">Contains silicone: don’t wear it if you’re allergic to silicone or any of the materials. Use it only on clean, intact skin. Ask a healthcare professional whether and how long to wear it, and stop if skin gets irritated or pain lasts or worsens.</p></div></div></div></div>
+</section>
+
+<!-- SUPPORT -->
+<section data-view="support" hidden>
+<style>
+.help{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.help img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:40% 20%;border-radius:10px}.con{list-style:none;margin:26px 0 0;padding:0;border-top:1px solid var(--line)}.con li{padding:14px 0;border-bottom:1px solid var(--line)}.con a{font:700 clamp(20px,2.4vw,26px)/1.3 "Red Hat Display",sans-serif}.con button{border:1px solid var(--soft);background:#fff;border-radius:6px;min-height:44px;padding:6px 14px;font-weight:700;margin-inline-start:10px}
+@media(max-width:820px){.help{grid-template-columns:minmax(0,1fr)}.con button{margin:8px 0 0;display:block}}
+details{border-bottom:1px solid var(--line);background:none}details:first-of-type{border-top:1px solid var(--line)}summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0}summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--blue);border-width:0 3px 3px 0;transform:rotate(45deg);margin:-6px 6px 0;transition:transform .2s}details[open] summary::after{transform:rotate(225deg);margin-top:6px}details p{padding:0 40px 22px 0}.fq{max-width:860px}
+</style>
+<div class="band"><div class="in help"><div><h1 tabindex="-1" data-de="Wir helfen bei Produkt und Größe">Help with products and sizing</h1><p class="lead" data-de="Nennen Sie uns Messwert, Land und Produktlink, dann können wir gezielt antworten.">Send your measurement, country and product link so we can answer precisely.</p>
+<ul class="con"><li><a href="mailto:support@fitmedic.com">support@fitmedic.com</a><button id="copy" data-de="Adresse kopieren">Copy address</button></li><li><a href="tel:+19493081229">+1 (949) 308-1229</a><p class="small" data-de="US-Nummer, pazifische Zeit. Aus Deutschland können Auslandsgebühren anfallen.">US number, Pacific Time. Calls from Germany may be charged as international.</p></li><li><p data-m="de" data-de="Lieferung oder Rückgabe? Das läuft über Ihre Amazon-Bestellung.">Delivery or return? That runs through your Amazon order.</p><p data-m="us" data-de="Lieferung und Rückgabe in den USA: Platzhalter, bis ein Händler feststeht.">US delivery and returns: placeholder until a retailer is confirmed.</p></li></ul></div>
+<figure style="margin:0"><img src="img/p-fit.jpg" width="1200" height="670" alt="Smiling older woman in an armchair by a window" data-alt-de="Lächelnde ältere Frau in einem Sessel am Fenster"><figcaption class="small" style="margin-top:10px" data-de="Illustratives KI-generiertes Bild, keine Support-Mitarbeiterin und keine Kundin.">Illustrative AI-generated image, not a support agent or customer.</figcaption></figure></div></div>
+<div class="band sky"><div class="in fq"><h2 style="margin-bottom:24px" data-de="Häufige Fragen">Common questions</h2>
+<details open><summary><h3 data-de="Wo kann ich kaufen?">Where can I buy?</h3></summary><p data-m="de" data-de="In Deutschland auf Amazon.de. Dort stehen Preis, Größen und Verfügbarkeit.">In Germany, on Amazon.de, which shows price, sizes and stock.</p><p data-m="us" data-de="Platzhalter: Händler und Verfügbarkeit in den USA sind noch nicht bestätigt.">Placeholder: the US retailer and availability are not confirmed yet.</p></details>
+<details><summary><h3 data-de="Welche Größe brauche ich?">Which size do I need?</h3></summary><p data-de="Messen Sie barfuß am Knöchel und nutzen Sie den <a href='#sizing'>Größenfinder</a>. An der Grenze gilt die größere Größe, mit Gelpolstern eine weitere Größe mehr.">Measure barefoot at the ankle bone and use the <a href="#sizing">size finder</a>. On a boundary take the larger size. For gel pads, go up one more.</p></details>
+<details><summary><h3 data-de="Kann ich die Bandage im Schuh tragen?">Can I wear it in a shoe?</h3></summary><p data-de="Ja, am besten unter einer dünnen Socke. Der Schuh sollte weiterhin bequem sitzen.">Yes, ideally under a thin sock. Your shoe should still feel comfortable.</p></details>
+<details><summary><h3 data-de="Wie wasche ich sie?">How do I wash it?</h3></summary><p data-de="Klettverschluss schließen, von Hand lauwarm mit mildem Waschmittel waschen und an der Luft trocknen. Nicht in den Trockner oder auf die Heizung. Das Pflegeetikett geht vor.">Close the fastener, hand wash lukewarm with mild detergent and air dry. Keep it off dryers and radiators. The care label comes first.</p></details>
+<details><summary><h3 data-de="Hilft sie bei einer Verletzung?">Will it help an injury?</h3></summary><p data-de="Das können wir nicht beurteilen. Lassen Sie Verletzungen untersuchen und fragen Sie dort, ob eine Bandage für Sie passt.">We can’t judge that. Have an injury examined and ask there whether a support is right for you.</p></details></div></div>
+</section>
+</main>
+<style>
+footer{background:var(--coal);color:#fff;padding:56px max(5vw,18px)}footer .in{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px}footer a{display:block;color:#fff;min-height:38px}footer p{font-size:15px;color:#c9ced3;margin-top:14px}footer img{width:230px;height:auto}footer h2{font-size:18px;margin-bottom:10px}@media(max-width:700px){footer .in{grid-template-columns:minmax(0,1fr)}}
+#toast{position:fixed;inset:auto 16px 16px;margin:auto;max-width:520px;background:#fff;color:var(--ink);border:3px solid var(--blue);padding:14px 18px;z-index:20;font-weight:700;border-radius:6px}#toast:empty{display:none}
+</style>
+<footer><div class="in"><div><img src="img/logo-on-dark.png" width="1016" height="184" alt="FITMEDIC"><p data-de="Eine Marke der FitMedic LLC, 2102 Business Center Drive, Suite 130, Irvine, CA 92612, USA.">A brand of FitMedic LLC, 2102 Business Center Drive, Suite 130, Irvine, CA 92612, USA.</p><p data-de="Diese Informationen ersetzen keinen ärztlichen Rat. Die gezeigten Personen sind KI-generierte Modelle, keine Kundinnen oder Kunden.">This information does not replace medical advice. People shown are AI-generated models, not customers.</p><p style="color:#ffd45c" data-de="Privater Designentwurf.">Private design draft.</p></div>
+<div><h2 data-de="Seiten">Pages</h2><a href="#products" data-de="Produkte">Products</a><a href="#sizing" data-de="Größe">Sizing</a><a href="#guides" data-de="Anleitungen">Guides</a><a href="#support" data-de="Hilfe">Support</a></div>
+<div><h2 data-de="Rechtliches">Legal</h2><a href="https://fitmedic.com/impressum/" target="_blank" rel="noopener" data-de="Impressum">Legal notice</a><a href="https://fitmedic.com/datenschutz/" target="_blank" rel="noopener" data-de="Datenschutz">Privacy policy</a></div></div></footer>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const S={lang:'en',market:'de',unit:'cm',cm:22,v:'std',topic:'measure',scene:0,shot:0};
+const t=(en,de)=>S.lang==='de'?de:en, L=o=>S.lang==='de'?o.de:o.en;
+const sizes=[['S',17,20],['M',20,24],['L',24,27],['XL',27,31]];
+const AMZ='https://www.amazon.de/-/en/FIT-MEDIC-Professional-Adjustable-Protection/dp/B0CRF85ZFM?th=1';
+const shots=[
+ {src:'foot.png',en:'Grey and blue, straps crossed and fastened. Product photo from fitmedic.com.',de:'Grau-blau, Riemen gekreuzt und befestigt. Produktfoto von fitmedic.com.'},
+ {src:'step4.jpg',r:1,en:'Black, straps fastened above the heel. From the existing FIT MEDIC guide.',de:'Schwarz, Riemen oberhalb der Ferse befestigt. Aus der bestehenden FIT MEDIC Anleitung.'},
+ {src:'step1.jpg',r:1,en:'Black, strap open under the foot. From the existing FIT MEDIC guide.',de:'Schwarz, Riemen offen unter dem Fuß. Aus der bestehenden FIT MEDIC Anleitung.'},
+ {src:'step3.jpg',r:1,en:'Black, straps crossing in an X. From the existing FIT MEDIC guide.',de:'Schwarz, Riemen zum X gekreuzt. Aus der bestehenden FIT MEDIC Anleitung.'}];
+const steps=[
+ {src:'step1.jpg',h:{en:'Pull it on',de:'Anziehen'},en:'Pull on the sleeve, with the strap under your foot.',de:'Bandage anziehen. Der Riemen liegt unter der Fußsohle.'},
+ {src:'step2.jpg',h:{en:'Even out',de:'Ausrichten'},en:'Lift both strap ends to equal length.',de:'Beide Riemenenden anheben und auf gleiche Länge bringen.'},
+ {src:'step3.jpg',h:{en:'Cross',de:'Kreuzen'},en:'Cross the straps over your ankle in an X.',de:'Die Riemen über dem Knöchel zu einem X kreuzen.'},
+ {src:'step4.jpg',h:{en:'Fasten',de:'Befestigen'},en:'Wrap above the heel and secure the fastener.',de:'Oberhalb der Ferse herumführen und den Verschluss befestigen.'}];
+const DG={k0:[0,0],k1:[1,0],k2:[0,1]};
+const kneeSvg=([tape,sl])=>`<svg viewBox="0 0 300 400" role="img" aria-label=""><path id="" d="M85 0C85 90 100 150 104 200C100 260 106 330 112 400H188C194 330 200 260 196 200C200 150 215 90 215 0Z" fill="#fff" stroke="#10212f" stroke-width="4"/>${sl?'<path d="M91 88C96 140 101 165 104 200C101 240 103 285 106 318H194C197 285 199 240 196 200C199 165 204 140 209 88Z" fill="#c4cbd1" stroke="#10212f" stroke-width="4"/><path d="M95 112H205M107 298H193" stroke="#005fbe" stroke-width="5"/><path d="M115 135V280M185 135V280" stroke="#4b5d6b" stroke-width="6" stroke-linecap="round"/><circle cx="150" cy="200" r="27" fill="#e6f1fb" stroke="#005fbe" stroke-width="10"/>':'<ellipse cx="150" cy="200" rx="32" ry="29" fill="#e6f1fb" stroke="#10212f" stroke-width="3"/>'}${tape?'<path d="M97 194Q150 214 203 194" fill="none" stroke="#005fbe" stroke-width="15"/>':''}</svg>`;
+const D=(d,en,de)=>({k:'d',d,en,de});
+const P=(src,en,de)=>({k:'p',src,en,de}),C=(en,de)=>({k:'c',en,de});
+const topics={
+ measure:{g:'ankle',h:{en:'Measure',de:'Messen'},f:{en:'Measure your ankle',de:'Knöchel messen'},d:{en:'Before you order',de:'Vor der Bestellung'},sc:[C('A soft tape measure and a bare foot. No sock, no shoe.','Ein weiches Maßband und ein nackter Fuß. Keine Socke, kein Schuh.'),{k:'t',en:'Tape straight around, level with the ankle bone. Not diagonally around the heel.',de:'Band gerade um den Knöchel, auf Höhe des Knochens. Nicht schräg um die Ferse.'},C('On a boundary? Take the larger size.','Auf der Grenze? Die größere Größe nehmen.'),C('Gel pads: one size larger. No size above XL.','Gelpolster: eine Größe größer. Keine Größe über XL.')]},
+ wear:{img:'p-wear.jpg',x:'33%',g:'ankle',h:{en:'Put on',de:'Anlegen'},f:{en:'Put it on',de:'Bandage anlegen'},d:{en:'Four steps with straps',de:'Vier Schritte mit Riemen'},sc:[P('p-wear.jpg','Open both straps fully before you start.','Öffnen Sie vor dem Anziehen beide Riemen ganz.'),...steps.map(s=>({k:'s',...s}))]},
+ fit:{img:'p-fit.jpg',x:'40%',g:'ankle',h:{en:'Check fit',de:'Sitz prüfen'},f:{en:'Check the fit',de:'Sitz prüfen'},d:{en:'Snug, never tight',de:'Fest, aber nie eng'},sc:[P('p-fit.jpg','Take a moment to check how it feels.','Nehmen Sie sich einen Moment und prüfen Sie den Sitz.'),{k:'s',src:'step4.jpg',en:'Two fingers slide under the strap. Snug, never tight.',de:'Zwei Finger passen unter den Riemen. Fest, aber nie eng.'},C('Numbness, tingling, discomfort or skin color change? Remove it.','Taubheit, Kribbeln, Unbehagen oder Verfärbung der Haut? Bandage abnehmen.'),C('If problems continue, see a doctor.','Halten die Beschwerden an, holen Sie ärztlichen Rat ein.')]},
+ care:{img:'p-care.jpg',x:'52%',g:'ankle',h:{en:'Care',de:'Pflege'},f:{en:'Wash and dry',de:'Waschen und trocknen'},d:{en:'Hand wash, air dry',de:'Handwäsche, lufttrocknen'},sc:[P('p-care.jpg','Close the fastener before you wash.','Vor dem Waschen den Klettverschluss schließen.'),C('Hand wash, lukewarm, mild detergent.','Handwäsche, lauwarm, mildes Waschmittel.'),C('Air dry. No dryer, no radiator.','An der Luft trocknen. Kein Trockner, keine Heizung.'),C('Follow the care label.','Das Pflegeetikett beachten.')]},
+ kmeasure:{g:'knee',h:{en:'Measure',de:'Messen'},sc:[D('k0','Stand with your leg straight and relaxed.','Stehen Sie mit geradem, entspanntem Bein.'),D('k1','Tape level over the center of the kneecap. Snug, not tight.','Band waagerecht über die Mitte der Kniescheibe. Anliegend, nicht eng.'),C('Measure the leg you’ll wear it on.','Das Bein messen, an dem Sie sie tragen.'),C('Between sizes or muscular thighs? Take the larger size.','Zwischen zwei Größen oder kräftige Oberschenkel? Die größere nehmen.')]},
+ kwear:{g:'knee',h:{en:'Put on',de:'Anlegen'},sc:[C('Sit down. Logo out, wider opening toward your thigh.','Hinsetzen. Logo nach außen, weitere Öffnung zum Oberschenkel.'),C('Pull it up by both sides evenly, not by the top edge.','Gleichmäßig an beiden Seiten hochziehen, nicht am oberen Rand.'),D('k2','Gel ring over the kneecap, side supports on either side.','Gelring auf der Kniescheibe, seitliche Stützen links und rechts.'),C('Smooth out wrinkles. Snug, never tight.','Falten glatt streichen. Fest, aber nie eng.'),C('Numbness, tingling, discomfort or skin color change? Remove it.','Taubheit, Kribbeln, Unbehagen oder Verfärbung der Haut? Bandage abnehmen.')]}};
+const knee=[['S',30,33],['M',33,36],['L',36,39],['XL',39,42],['2XL',42,45]];
+const fmt=n=>n.toLocaleString(S.lang==='de'?'de-DE':'en-US',{maximumFractionDigits:1,useGrouping:false});
+const conv=c=>S.unit==='cm'?c:c/2.54, unit=()=>S.unit==='cm'?'cm':t('in','Zoll');
+$$('[data-de]').forEach(e=>e.dataset.en=e.innerHTML);
+$$('[data-aria-de]').forEach(e=>e.dataset.ariaEn=e.getAttribute('aria-label'));
+$$('[data-alt-de]').forEach(e=>e.dataset.altEn=e.alt);
+const TAPE=$('#tapefig').outerHTML.replace('id="tapefig"','').replace(/<path d="M206[\s\S]*<\/text>/,'');
+$('#scale').innerHTML=sizes.map(([n])=>`<div data-z="${n}"><b>${n}</b><span></span></div>`).join('')+'<div id="mark"></div>';
+const press=(sel,f)=>$$(sel).forEach(b=>b.setAttribute('aria-pressed',f(b)));
+
+function size(keep){
+  const ok=Number.isFinite(S.cm),c=S.cm;let i=ok?sizes.findIndex(([,a,b],k)=>c>=a&&(c<b||(k===3&&c<=b))):-1;
+  const base=i;if(i>=0&&S.v==='gel')i++;const hit=base>=0?sizes[i]:null,n=hit?hit[0]:'?',shown=ok?`${fmt(conv(c))} ${unit()}`:'';
+  $('#big').textContent=n;$('#tape').textContent=shown||'?';
+  sizes.forEach(([z,a,b])=>{const d=$(`[data-z="${z}"]`);d.classList.toggle('on',z===n);d.querySelector('span').textContent=`${fmt(conv(a))}–${fmt(conv(b))}`});
+  $('#mark').hidden=base<0;if(base>=0)$('#mark').style.left=(c-17)/14*100+'%';
+  let a,b;
+  if(!ok){a=t('Enter your ankle measurement.','Geben Sie Ihren Knöchelumfang ein.');b=t('Use a number, such as 22.','Zum Beispiel 22.')}
+  else if(base<0){a=t(`${shown} is outside the published chart.`,`${shown} liegt außerhalb der veröffentlichten Tabelle.`);b=t('Measure again. If the number is right, write to support@fitmedic.com before ordering.','Messen Sie noch einmal. Stimmt der Wert, schreiben Sie vor der Bestellung an support@fitmedic.com.')}
+  else if(!hit){a=t('There is no size above XL.','Über XL gibt es keine Größe.');b=t('Your ankle measures as XL, and gel pads need one size more. Look at the cross-strap version, or ask us.','Ihr Knöchel entspricht XL, mit Gelpolstern bräuchten Sie eine Größe mehr. Sehen Sie sich die Kreuzband-Ausführung an oder fragen Sie uns.')}
+  else{a=t(`Your size is ${n} for a ${shown} ankle.`,`Bei ${shown} Knöchelumfang ist ${n} Ihre Größe.`);b=S.v==='gel'?t(`Your ankle measures as ${sizes[base][0]}. Gel pads need one size more.`,`Ihr Knöchel entspricht ${sizes[base][0]}. Mit Gelpolstern ist es eine Größe mehr.`):base>0&&c===sizes[base][1]?t('You are right on a boundary, so this is the larger size.','Sie liegen genau auf der Grenze. Dies ist die größere Größe.'):t('Confirm it against the chart on the product listing.','Vergleichen Sie sie mit der Tabelle im Produktangebot.')}
+  $('#r1').textContent=a;$('#r1').style.fontWeight=700;$('#r2').textContent=b;
+  if(ok){$('#rng').value=c;$('#rng').setAttribute('aria-valuetext',shown);if(!keep)$('#num').value=fmt(conv(c))}
+  $('#v-'+S.v).checked=true;press('[data-unit]',x=>x.dataset.unit===S.unit);
+}
+function shot(){const s=shots[S.shot],m=$('#shot');m.src='img/'+s.src;m.alt=L(s);m.className=s.r?'round':'';$('#shotcap').textContent=L(s);press('#thumbs button',b=>+b.dataset.i===S.shot)}
+function scene(){
+  const T=topics[S.topic],s=T.sc[S.scene],n=T.sc.length;
+  const pic=s.k==='p'?`<img src="img/${s.src}" alt="">`:s.k==='s'?`<div class="still"><img src="img/${s.src}" alt=""></div>`:s.k==='t'?`<div class="still">${TAPE}</div>`:s.k==='d'?`<div class="still">${kneeSvg(DG[s.d])}</div>`:`<div class="card">${L(s)}</div>`;
+  $('#scr').innerHTML=pic+`<span class="badge">${t('Storyboard, video not made yet','Storyboard, Video noch nicht erstellt')}</span>`+(s.k==='c'?'':`<div class="sub">${L(s)}</div>`);
+  $('#src').textContent=s.k==='p'?t('AI-generated presenter, not a customer or health professional.','KI-generierte Person, keine Kundin, kein Kunde und kein Fachpersonal.'):s.k==='s'?t('Reference still from the existing FIT MEDIC guide, to be replaced.','Referenzbild aus der bestehenden FIT MEDIC Anleitung, wird ersetzt.'):s.k==='t'?t('Diagram based on the published measuring guide.','Zeichnung nach der veröffentlichten Messanleitung.'):s.k==='d'?t('Diagram based on the published knee guide. Not a product photo.','Zeichnung nach der veröffentlichten Knieanleitung. Kein Produktfoto.'):t('Text card.','Texttafel.');
+  $('#list').innerHTML=T.sc.map((x,i)=>`<li><button data-i="${i}" aria-pressed="${i===S.scene}">${i+1}. ${L(x)}</button></li>`).join('');
+  $('#pos').textContent=t(`Scene ${S.scene+1} of ${n}`,`Szene ${S.scene+1} von ${n}`);$('#prev').disabled=!S.scene;$('#next').disabled=S.scene===n-1;
+  press('#tabs button',b=>b.dataset.k===S.topic);$$('[data-g]').forEach(e=>e.hidden=e.dataset.g!==T.g);
+}
+function draw(){
+  document.documentElement.lang=S.lang;document.body.dataset.market=S.market;const de=S.lang==='de';
+  $$('[data-de]').forEach(e=>e.innerHTML=de?e.dataset.de:e.dataset.en);
+  $$('[data-aria-de]').forEach(e=>e.setAttribute('aria-label',de?e.dataset.ariaDe:e.dataset.ariaEn));
+  $$('[data-alt-de]').forEach(e=>e.alt=de?e.dataset.altDe:e.dataset.altEn);
+  press('[data-market-set]',b=>b.dataset.marketSet===S.market);press('[data-lang-set]',b=>b.dataset.langSet===S.lang);
+  $$('[data-rank]').forEach(e=>e.innerHTML=`<div class="rank"><strong>${t('No. 3','Nr. 3')}</strong><div><b>${t('in Foot Supports on Amazon.de','in „Foot Supports“ auf Amazon.de')}</b>${t('4.4 out of 5 from 190 ratings','4,4 von 5 bei 190 Bewertungen')}</div><p class="small">${t('Amazon Germany, checked January 1, 2027. Rankings and ratings change.','Amazon Deutschland, Stand 1. Januar 2027. Rang und Bewertungen ändern sich.')} <a href="${AMZ}" target="_blank" rel="noopener">${t('FIT MEDIC adjustable ankle brace, ASIN B0CRF85ZFM','Verstellbare FIT MEDIC Sprung&shy;gelenk&shy;bandage, ASIN B0CRF85ZFM')}</a></p></div>`);
+  $$('[data-four]').forEach(e=>e.innerHTML=sizes.map(([n,a,b])=>`<div><b>${n}</b>${S.market==='us'?`${fmt(a/2.54)}–${fmt(b/2.54)} ${t('in','Zoll')}`:`${a}–${b} cm`}</div>`).join(''));
+  $$('[data-faces]').forEach(e=>e.innerHTML=Object.entries(topics).filter(([,T])=>T.g==='ankle').map(([k,T])=>`<a href="#guides" data-topic="${k}">${T.img?`<img src="img/${T.img}" style="object-position:${T.x}" alt="" width="1200" height="670">`:`<span class="dg">${TAPE}</span>`}<b>${L(T.f)}</b><span>${L(T.d)}</span></a>`).join(''));
+  $('#tabs').innerHTML=[['ankle',t('Ankle support','Sprunggelenkbandage')],['knee',t('Knee support','Kniebandage')]].map(([g,n])=>`<div><h2>${n}</h2><div>${Object.entries(topics).filter(([,T])=>T.g===g).map(([k,T])=>`<button data-k="${k}">${L(T.h)}</button>`).join('')}</div></div>`).join('');
+  $('#ksize').innerHTML=knee.map(([n,a,b])=>`<tr><th scope="row">${n}</th><td>${S.market==='us'?`${(a/2.54).toLocaleString(S.lang==='de'?'de-DE':'en-US',{minimumFractionDigits:1,maximumFractionDigits:1})}–${(b/2.54).toLocaleString(S.lang==='de'?'de-DE':'en-US',{minimumFractionDigits:1,maximumFractionDigits:1})} ${t('in','Zoll')}`:`${a}–${b} cm`}</td></tr>`).join('');
+  $$('.stack tbody tr').forEach(r=>[...r.cells].forEach((c,i)=>i&&(c.dataset.l=$('.stack').tHead.rows[0].cells[i].textContent)));
+  $('#thumbs').innerHTML=shots.map((s,i)=>`<button data-i="${i}" aria-label="${t('Show photo','Foto zeigen')} ${i+1}"><img src="img/${s.src}" alt=""></button>`).join('');
+  $('#steps').innerHTML=steps.map((s,i)=>`<li><img src="img/${s.src}" alt="" width="540" height="540"><h3>${i+1}. ${L(s.h)}</h3><p>${L(s)}</p></li>`).join('');
+  $('#toast').textContent='';size();shot();scene();
+}
+const views=['home','products','sizing','guides','support'];let first=true;
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'home';
+  $$('[data-view]').forEach(s=>s.hidden=s.dataset.view!==v);$$('#nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));nav(false);
+  if(!first){scrollTo(0,0);$(`[data-view=${v}] h1`).focus({preventScroll:true})}first=false}
+const nav=o=>{$('#nav').classList.toggle('open',o);$('#menu').setAttribute('aria-expanded',o)};
+let tm;const toast=m=>{$('#toast').textContent=m;clearTimeout(tm);tm=setTimeout(()=>$('#toast').textContent='',6000)};
+addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+  if(b=q('[data-market-set]')){S.market=b.dataset.marketSet;S.unit=S.market==='us'?'in':'cm';draw()}
+  else if(b=q('[data-lang-set]')){S.lang=b.dataset.langSet;draw()}
+  else if(b=q('[data-unit]')){S.unit=b.dataset.unit;size()}
+  else if(b=q('[data-pick]')){S.v=b.dataset.pick;size()}
+  else if(b=q('[data-topic]')){S.topic=b.dataset.topic;S.scene=0;scene()}
+  else if(b=q('#tabs button')){S.topic=b.dataset.k;S.scene=0;scene()}
+  else if(b=q('#list button')){S.scene=+b.dataset.i;scene();$(`#list [data-i="${S.scene}"]`).focus()}
+  else if(b=q('#thumbs button')){S.shot=+b.dataset.i;shot()}
+  else if(q('#prev')){S.scene--;scene()}else if(q('#next')){S.scene++;scene()}
+  else if(q('#menu'))nav(!$('#nav').classList.contains('open'));
+  else if(q('[data-ph]'))toast(t('Placeholder: no US retailer link has been set yet.','Platzhalter: Es ist noch kein Link zu einem US-Händler hinterlegt.'));
+  else if(q('#copy')){const no=()=>toast('support@fitmedic.com');try{navigator.clipboard.writeText('support@fitmedic.com').then(()=>toast(t('Address copied.','Adresse kopiert.')),no)}catch{no()}}
+  if(q('#nav a'))nav(false)});
+$$('[name=v]').forEach(r=>r.onchange=()=>{S.v=r.value;size()});
+$('#rng').oninput=e=>{S.cm=+e.target.value;size()};
+$('#num').oninput=e=>{const x=e.target.value.trim().replace(',','.'),n=x?Number(x):NaN;S.cm=S.unit==='cm'?n:n*2.54;
+  // an inch value that reads the same as a rounded chart limit counts as that limit
+  if(S.unit==='in')for(const b of [17,20,24,27,31])if(Math.abs(n-b/2.54)<.05&&fmt(n)===fmt(b/2.54))S.cm=b;size(true)};
+$('#form').onsubmit=e=>e.preventDefault();
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#nav').classList.contains('open')){nav(false);$('#menu').focus()}});
+addEventListener('hashchange',route);draw();route();
+const h=window.claude?.hot;h?.snapshot?.(()=>({...S,cm:Number.isFinite(S.cm)?S.cm:22}));h?.ready?.(d=>{if(d?.lang){Object.assign(S,d);draw()}});
+}
+</script>
+</body></html>
